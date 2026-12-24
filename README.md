@@ -24,7 +24,9 @@
 <br/>
 
 ![Profile Views](https://komarev.com/ghpvc/?username=chahar-01&label=PROFILE%20VIEWS&style=for-the-badge&color=blueviolet)
+
 ![GitHub Followers](https://img.shields.io/github/followers/chahar-01?style=for-the-badge&logo=github&label=Followers&color=7B2CBF)
+
 ![GitHub Stars](https://img.shields.io/github/stars/chahar-01?style=for-the-badge&logo=github&label=Stars&color=00C9FF)
 
 </div>
@@ -90,31 +92,31 @@ const prashant = {
 
 ### 💻 Programming Languages
 
-<img src="https://skillicons.dev/icons?i=java,cpp,js,python,php&amp;theme=dark" alt="Programming Languages"/>
+<img src="https://skillicons.dev/icons?i=java,cpp,js,python,php&theme=dark" alt="Programming Languages"/>
 
 ### 🎨 Frontend Development
 
-<img src="https://skillicons.dev/icons?i=html,css,react,tailwind,bootstrap,vite&amp;theme=dark" alt="Frontend Technologies"/>
+<img src="https://skillicons.dev/icons?i=html,css,react,tailwind,bootstrap,vite&theme=dark" alt="Frontend Technologies"/>
 
 ### ⚙️ Backend Development
 
-<img src="https://skillicons.dev/icons?i=nodejs,express,fastapi&amp;theme=dark" alt="Backend Technologies"/>
+<img src="https://skillicons.dev/icons?i=nodejs,express,fastapi&theme=dark" alt="Backend Technologies"/>
 
 ### 🗄️ Databases
 
-<img src="https://skillicons.dev/icons?i=mongodb,mysql&amp;theme=dark" alt="Databases"/>
+<img src="https://skillicons.dev/icons?i=mongodb,mysql&theme=dark" alt="Databases"/>
 
 ### 🤖 Artificial Intelligence & Deep Learning
 
-<img src="https://skillicons.dev/icons?i=python,pytorch&amp;theme=dark" alt="AI and Deep Learning"/>
+<img src="https://skillicons.dev/icons?i=python,pytorch&theme=dark" alt="AI and Deep Learning"/>
 
 ### 🛠️ Developer Tools
 
-<img src="https://skillicons.dev/icons?i=git,github,postman,figma,vscode&amp;theme=dark" alt="Developer Tools"/>
+<img src="https://skillicons.dev/icons?i=git,github,postman,figma,vscode&theme=dark" alt="Developer Tools"/>
 
 ### ☁️ Deployment & Hosting
 
-<img src="https://skillicons.dev/icons?i=vercel,netlify&amp;theme=dark" alt="Deployment Platforms"/>
+<img src="https://skillicons.dev/icons?i=vercel,netlify&theme=dark" alt="Deployment Platforms"/>
 
 <br/>
 
@@ -166,11 +168,11 @@ const prashant = {
 </ul>
 
 <p>
-<img src="https://skillicons.dev/icons?i=react,nodejs,express,mongodb,tailwind&amp;theme=dark" alt="StudySphere Tech Stack"/>
+<img src="https://skillicons.dev/icons?i=react,nodejs,express,mongodb,tailwind&theme=dark" alt="StudySphere Tech Stack"/>
 </p>
 
 <a href="https://study-sphere-beta-lime.vercel.app/">
-  <img src="https://img.shields.io/badge/LIVE_DEMO-00C853?style=for-the-badge&amp;logo=vercel&amp;logoColor=white" alt="StudySphere Live Demo"/>
+  <img src="https://img.shields.io/badge/LIVE_DEMO-00C853?style=for-the-badge&logo=vercel&logoColor=white" alt="StudySphere Live Demo"/>
 </a>
 
 </td>
@@ -189,17 +191,17 @@ const prashant = {
   <li>96.20% Validation Accuracy</li>
   <li>38 Healthy and Diseased Plant Classes</li>
   <li>MobileNetV2 Architecture</li>
-  <li>Transfer Learning &amp; Fine-Tuning</li>
+  <li>Transfer Learning & Fine-Tuning</li>
   <li>Top 5 Predictions</li>
-  <li>Confidence Scores &amp; Treatment Suggestions</li>
+  <li>Confidence Scores & Treatment Suggestions</li>
 </ul>
 
 <p>
-<img src="https://skillicons.dev/icons?i=python,pytorch,fastapi,html,css,js&amp;theme=dark" alt="PlantGuard AI Tech Stack"/>
+<img src="https://skillicons.dev/icons?i=python,pytorch,fastapi,html,css,js&theme=dark" alt="PlantGuard AI Tech Stack"/>
 </p>
 
 <a href="https://plant-disease-detection-z7mt.onrender.com/">
-  <img src="https://img.shields.io/badge/LIVE_DEMO-00C853?style=for-the-badge&amp;logo=render&amp;logoColor=white" alt="PlantGuard AI Live Demo"/>
+  <img src="https://img.shields.io/badge/LIVE_DEMO-00C853?style=for-the-badge&logo=render&logoColor=white" alt="PlantGuard AI Live Demo"/>
 </a>
 
 </td>
@@ -219,7 +221,7 @@ const prashant = {
 </p>
 
 <a href="https://vistastay-w535.onrender.com/">
-  <img src="https://img.shields.io/badge/LIVE_DEMO-00C853?style=for-the-badge&amp;logo=render&amp;logoColor=white" alt="VistaStay Live Demo"/>
+  <img src="https://img.shields.io/badge/LIVE_DEMO-00C853?style=for-the-badge&logo=render&logoColor=white" alt="VistaStay Live Demo"/>
 </a>
 
 </td>
@@ -242,7 +244,7 @@ const prashant = {
 </ul>
 
 <p>
-<img src="https://skillicons.dev/icons?i=html,css,js&amp;theme=dark" alt="Dice Game Tech Stack"/>
+<img src="https://skillicons.dev/icons?i=html,css,js&theme=dark" alt="Dice Game Tech Stack"/>
 </p>
 
 </td>
@@ -276,12 +278,13 @@ const prashant = {
 
 <div align="center">
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=chahar-01&amp;show_icons=true&amp;theme=tokyonight&amp;hide_border=true&amp;rank_icon=github&amp;include_all_commits=true" alt="GitHub Statistics"/>
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=chahar-01&amp;layout=donut&amp;theme=tokyonight&amp;hide_border=true" alt="Most Used Languages"/>
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=chahar-01&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github&include_all_commits=true" alt="GitHub Statistics"/>
+
+<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=chahar-01&layout=donut&theme=tokyonight&hide_border=true" alt="Most Used Languages"/>
 
 <br/><br/>
 
-<img width="95%" src="https://streak-stats.demolab.com?user=chahar-01&amp;theme=tokyonight&amp;hide_border=true" alt="GitHub Streak"/>
+<img width="95%" src="https://streak-stats.demolab.com?user=chahar-01&theme=tokyonight&hide_border=true" alt="GitHub Streak"/>
 
 </div>
 
@@ -293,7 +296,7 @@ const prashant = {
 
 <div align="center">
 
-<img width="100%" src="https://github-profile-trophy.vercel.app/?username=chahar-01&amp;theme=tokyonight&amp;no-frame=true&amp;no-bg=true&amp;margin-w=10&amp;margin-h=10&amp;row=2&amp;column=4" alt="GitHub Trophies"/>
+<img width="100%" src="https://github-profile-trophy.vercel.app/?username=chahar-01&theme=tokyonight&no-frame=true&no-bg=true&margin-w=10&margin-h=10&row=2&column=4" alt="GitHub Trophies"/>
 
 </div>
 
@@ -305,7 +308,7 @@ const prashant = {
 
 <div align="center">
 
-<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=chahar-01&amp;theme=tokyo-night&amp;hide_border=true&amp;area=true" alt="Contribution Activity Graph"/>
+<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=chahar-01&theme=tokyo-night&hide_border=true&area=true" alt="Contribution Activity Graph"/>
 
 </div>
 
@@ -317,13 +320,15 @@ const prashant = {
 
 <div align="center">
 
-<img width="100%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=chahar-01&amp;theme=tokyonight" alt="GitHub Profile Summary"/>
+<img width="100%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=chahar-01&theme=tokyonight" alt="GitHub Profile Summary"/>
 
-<img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=chahar-01&amp;theme=tokyonight" alt="Repositories Per Language"/>
-<img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=chahar-01&amp;theme=tokyonight" alt="Most Commit Language"/>
+<img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=chahar-01&theme=tokyonight" alt="Repositories Per Language"/>
 
-<img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=chahar-01&amp;theme=tokyonight" alt="Profile Statistics"/>
-<img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=chahar-01&amp;theme=tokyonight&amp;utcOffset=5.5" alt="Productive Time"/>
+<img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=chahar-01&theme=tokyonight" alt="Most Commit Language"/>
+
+<img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=chahar-01&theme=tokyonight" alt="Profile Statistics"/>
+
+<img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=chahar-01&theme=tokyonight&utcOffset=5.5" alt="Productive Time"/>
 
 </div>
 
@@ -372,6 +377,7 @@ const prashant = {
 ### 🔵 Coding Profiles
 
 [![LeetCode](https://img.shields.io/badge/LEETCODE-View_Profile-FFA116?style=for-the-badge&logo=leetcode&logoColor=white)](https://leetcode.com/u/Prashantkumarchahar/)
+
 [![Codeforces](https://img.shields.io/badge/CODEFORCES-View_Profile-1F8ACB?style=for-the-badge&logo=codeforces&logoColor=white)](https://codeforces.com/profile/Prashant_chahar)
 
 </div>
@@ -399,12 +405,13 @@ const prashant = {
 **Interested in collaborating on projects, discussing technology or building something meaningful together?**
 
 [![LinkedIn](https://img.shields.io/badge/CONNECT_ON_LINKEDIN-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/prashant-chahar)
+
 [![Email](https://img.shields.io/badge/SEND_ME_AN_EMAIL-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:prashantkchahar@gmail.com)
 
 ### Thanks for visiting my profile! ❤️
 
 ⭐ Feel free to explore my repositories and star the projects you find interesting.
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&amp;color=0:00C9FF,100:9200FF&amp;height=150&amp;section=footer" alt="Footer"/>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&amp;color=0:00C9FF,50:6A00FF,100:9200FF&amp;height=150&amp;section=footer" alt="Footer"/>
 
 </div>
