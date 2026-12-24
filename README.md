@@ -175,15 +175,25 @@ A browser-based dice game built using core web technologies.
 
 ---
 
-## 📊 GitHub Statistics
+## 📊 GitHub Analytics
 
 <div align="center">
 
-<img width="48%" src="https://github-readme-stats.vercel.app/api?username=chahar-01&show_icons=true&theme=tokyonight&hide_border=true" />
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=chahar-01&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github&include_all_commits=true" alt="GitHub Statistics"/>
 
-<img width="48%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=chahar-01&layout=compact&theme=tokyonight&hide_border=true" />
+<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=chahar-01&layout=donut&theme=tokyonight&hide_border=true" alt="Most Used Languages"/>
 
-<img width="90%" src="https://streak-stats.demolab.com?user=chahar-01&theme=tokyonight&hide_border=true" />
+<img width="95%" src="https://streak-stats.demolab.com?user=chahar-01&theme=tokyonight&hide_border=true" alt="GitHub Streak"/>
+
+</div>
+
+---
+
+## 🏆 GitHub Trophies
+
+<div align="center">
+
+<img width="100%" src="https://github-profile-trophy.vercel.app/?username=chahar-01&theme=tokyonight&no-frame=true&no-bg=true&margin-w=10&row=1" alt="GitHub Trophies"/>
 
 </div>
 
@@ -193,15 +203,33 @@ A browser-based dice game built using core web technologies.
 
 <div align="center">
 
-![Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=chahar-01&theme=tokyo-night&hide_border=true)
+<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=chahar-01&theme=tokyo-night&hide_border=true&area=true" alt="Contribution Activity Graph"/>
 
 </div>
 
-<!-- Contribution snake will be enabled after GitHub Actions setup.
+---
 
-![Contribution Snake](https://raw.githubusercontent.com/chahar-01/chahar-01/output/github-contribution-grid-snake-dark.svg)
+## 🐍 Contribution Snake
 
--->
+<div align="center">
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/chahar-01/chahar-01/output/github-contribution-grid-snake-dark.svg"/>
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/chahar-01/chahar-01/output/github-contribution-grid-snake.svg"/>
+  <img alt="GitHub Contribution Snake" src="https://raw.githubusercontent.com/chahar-01/chahar-01/output/github-contribution-grid-snake.svg"/>
+</picture>
+
+</div>
+
+---
+
+## 💻 LeetCode Statistics
+
+<div align="center">
+
+[![LeetCode Stats](https://leetcard.jacoblin.cool/Prashantkumarchahar?theme=dark&font=Fira%20Code&ext=heatmap)](https://leetcode.com/u/Prashantkumarchahar/)
+
+</div>
 
 ---
 
