@@ -91,37 +91,37 @@ const prashant = {
 **Languages**
 
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=java,cpp,python,js,php&theme=light" alt="Languages"/>
+  <img src="https://skillicons.dev/icons?i=java,cpp,python,js,php&theme=dark" alt="Languages"/>
 </p>
 
 **Frontend**
 
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=html,css,react,tailwind,bootstrap,vite&theme=light" alt="Frontend"/>
+  <img src="https://skillicons.dev/icons?i=html,css,react,tailwind,bootstrap,vite&theme=dark" alt="Frontend"/>
 </p>
 
 **Backend & Databases**
 
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=nodejs,express,fastapi,mongodb,mysql&theme=light" alt="Backend and Databases"/>
+  <img src="https://skillicons.dev/icons?i=nodejs,express,fastapi,mongodb,mysql&theme=dark" alt="Backend and Databases"/>
 </p>
 
 **Artificial Intelligence & Deep Learning**
 
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=python,pytorch&theme=light" alt="Artificial Intelligence and Deep Learning"/>
+  <img src="https://skillicons.dev/icons?i=python,pytorch&theme=dark" alt="Artificial Intelligence and Deep Learning"/>
 </p>
 
 **Developer Tools**
 
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=postman,figma,vscode&theme=light" alt="Developer Tools"/>
+  <img src="https://skillicons.dev/icons?i=postman,figma,vscode&theme=dark" alt="Developer Tools"/>
 </p>
 
 **DevOps & Cloud**
 
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=git,github,vercel,netlify&theme=light" alt="DevOps and Cloud"/>
+  <img src="https://skillicons.dev/icons?i=git,github,vercel,netlify&theme=dark" alt="DevOps and Cloud"/>
 </p>
 
 **Additional Platforms & Integrations**
@@ -172,7 +172,7 @@ const prashant = {
 </ul>
 
 <p>
-<img src="https://skillicons.dev/icons?i=react,nodejs,express,mongodb,tailwind&theme=light" alt="StudySphere Tech Stack"/>
+<img src="https://skillicons.dev/icons?i=react,nodejs,express,mongodb,tailwind&theme=dark" alt="StudySphere Tech Stack"/>
 </p>
 
 <a href="https://study-sphere-beta-lime.vercel.app/">
@@ -201,7 +201,7 @@ const prashant = {
 </ul>
 
 <p>
-<img src="https://skillicons.dev/icons?i=python,pytorch,fastapi,html,css,js&theme=light" alt="PlantGuard AI Tech Stack"/>
+<img src="https://skillicons.dev/icons?i=python,pytorch,fastapi,html,css,js&theme=dark" alt="PlantGuard AI Tech Stack"/>
 </p>
 
 <a href="https://plant-disease-detection-z7mt.onrender.com/">
@@ -248,7 +248,7 @@ const prashant = {
 </ul>
 
 <p>
-<img src="https://skillicons.dev/icons?i=html,css,js&theme=light" alt="Dice Game Tech Stack"/>
+<img src="https://skillicons.dev/icons?i=html,css,js&theme=dark" alt="Dice Game Tech Stack"/>
 </p>
 
 </td>
@@ -282,9 +282,9 @@ const prashant = {
 
 <div align="center">
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=chahar-01&show_icons=true&theme=default&hide_border=true&rank_icon=github&include_all_commits=true" alt="GitHub Statistics"/>
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=chahar-01&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github&include_all_commits=true" alt="GitHub Statistics"/>
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=chahar-01&layout=donut&theme=default&hide_border=true" alt="Most Used Languages"/>
+<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=chahar-01&layout=donut&theme=tokyonight&hide_border=true" alt="Most Used Languages"/>
 
 <br/><br/>
 
@@ -304,7 +304,7 @@ const prashant = {
 
 <div align="center">
 
-<img width="100%" src="https://github-trophies.vercel.app/?username=chahar-01&amp;theme=flat&amp;no-frame=true&amp;no-bg=true&amp;margin-w=10&amp;margin-h=10&amp;row=2&amp;column=4" alt="GitHub Trophies"/>
+<img width="100%" src="https://github-trophies.vercel.app/?username=chahar-01&amp;theme=tokyonight&amp;no-frame=true&amp;no-bg=true&amp;margin-w=10&amp;margin-h=10&amp;row=2&amp;column=4" alt="GitHub Trophies"/>
 
 </div>
 
@@ -318,7 +318,7 @@ const prashant = {
 
 <div align="center">
 
-<img width="100%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=chahar-01&amp;theme=default" alt="GitHub Contribution Activity"/>
+<img width="100%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=chahar-01&amp;theme=tokyonight" alt="GitHub Contribution Activity"/>
 
 </div>
 
@@ -339,15 +339,15 @@ const prashant = {
 
 <div align="center">
 
-<img width="100%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=chahar-01&theme=default" alt="GitHub Profile Summary"/>
+<img width="100%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=chahar-01&theme=tokyonight" alt="GitHub Profile Summary"/>
 
-<img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=chahar-01&theme=default" alt="Repositories Per Language"/>
+<img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=chahar-01&theme=tokyonight" alt="Repositories Per Language"/>
 
-<img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=chahar-01&theme=default" alt="Most Commit Language"/>
+<img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=chahar-01&theme=tokyonight" alt="Most Commit Language"/>
 
-<img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=chahar-01&theme=default" alt="Profile Statistics"/>
+<img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=chahar-01&theme=tokyonight" alt="Profile Statistics"/>
 
-<img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=chahar-01&theme=default&utcOffset=5.5" alt="Productive Time"/>
+<img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=chahar-01&theme=tokyonight&utcOffset=5.5" alt="Productive Time"/>
 
 </div>
 
@@ -389,7 +389,7 @@ const prashant = {
 
 ### 🟠 LeetCode Statistics
 
-[![LeetCode Stats](https://leetcard.jacoblin.cool/Prashantkumarchahar?theme=light&font=Fira%20Code&ext=heatmap)](https://leetcode.com/u/Prashantkumarchahar/)
+[![LeetCode Stats](https://leetcard.jacoblin.cool/Prashantkumarchahar?theme=dark&font=Fira%20Code&ext=heatmap)](https://leetcode.com/u/Prashantkumarchahar/)
 
 <br/>
 
