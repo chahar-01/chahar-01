@@ -312,9 +312,18 @@ const prashant = {
 
 <div align="center">
 
-[![Prashant's GitHub Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=chahar-01&bg_color=0d1117&color=70d6ff&line=9200ff&point=ffffff&area=true&area_color=9200ff&hide_border=true)](https://github.com/chahar-01)
+<img width="100%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=chahar-01&amp;theme=tokyonight" alt="GitHub Contribution Activity"/>
 
 </div>
+
+---
+
+<!-- <div align="center">
+
+[![Prashant's GitHub Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=chahar-01&bg_color=0d1117&color=70d6ff&line=9200ff&point=ffffff&area=true&area_color=9200ff&hide_border=true)](https://github.com/chahar-01)
+
+</div> -->
+
 
 ---
 
