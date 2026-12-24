@@ -1,3 +1,4 @@
+
 <!-- ==================== ANIMATED BANNER ==================== -->
 
 <div align="center">
@@ -8,7 +9,7 @@
 
 <div align="center">
 
-  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&amp;color=0:00C9FF,100:9200FF&amp;height=200&amp;section=header&amp;text=Prashant%20Chahar&amp;fontSize=45&amp;fontColor=ffffff&amp;animation=fadeIn" alt="Prashant Chahar"/>&amp;color=0:00C9FF,100:9200FF&amp;height=200&amp;section=header&amp;text=Prashant%20Chahar&amp;fontSize=45&amp;fontColor=ffffff&amp;animation=fadeIn" alt="Prashant Chahar"/>&color=0:00C9FF,50:6A00FF,100:9200FF&height=220&section=header&text=Prashant%20Chahar&fontSize=45&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Full%20Stack%20Developer%20%7C%20AI%20%26%20ML%20Enthusiast&descSize=15&descAlignY=60" alt="Prashant Chahar"/>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&amp;color=0:00C9FF,100:9200FF&amp;height=200&amp;section=header&amp;text=Prashant%20Chahar&amp;fontSize=45&amp;fontColor=ffffff&amp;animation=fadeIn" alt="Prashant Chahar"/>
 
 [![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=70D6FF&center=true&vCenter=true&width=700&lines=Full+Stack+Developer;AI+%26+ML+Enthusiast;Java+%7C+DSA+%7C+Problem+Solving;Passionate+About+Technology;Building+Ideas+Into+Reality;Always+Learning+Something+New)](https://git.io/typing-svg)
 
@@ -85,45 +86,49 @@ const prashant = {
 
 <!-- ==================== TECHNOLOGY STACK ==================== -->
 
-## ⚡ Technical Arsenal
+## 🛠️ Tech Stack
 
-<div align="center">
+**Languages**
 
-### 💻 Programming Languages
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=java,cpp,python,js,php&theme=dark" alt="Languages"/>
+</p>
 
-<img src="https://skillicons.dev/icons?i=java,cpp,js,python,php&theme=dark" alt="Programming Languages"/>
+**Frontend**
 
-### 🎨 Frontend Development
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=html,css,react,tailwind,bootstrap,vite&theme=dark" alt="Frontend"/>
+</p>
 
-<img src="https://skillicons.dev/icons?i=html,css,react,tailwind,bootstrap,vite&theme=dark" alt="Frontend Technologies"/>
+**Backend & Databases**
 
-### ⚙️ Backend Development
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=nodejs,express,fastapi,mongodb,mysql&theme=dark" alt="Backend and Databases"/>
+</p>
 
-<img src="https://skillicons.dev/icons?i=nodejs,express,fastapi&theme=dark" alt="Backend Technologies"/>
+**Artificial Intelligence & Deep Learning**
 
-### 🗄️ Databases
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=python,pytorch&theme=dark" alt="Artificial Intelligence and Deep Learning"/>
+</p>
 
-<img src="https://skillicons.dev/icons?i=mongodb,mysql&theme=dark" alt="Databases"/>
+**Developer Tools**
 
-### 🤖 Artificial Intelligence & Deep Learning
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=postman,figma,vscode&theme=dark" alt="Developer Tools"/>
+</p>
 
-<img src="https://skillicons.dev/icons?i=python,pytorch&theme=dark" alt="AI and Deep Learning"/>
+**DevOps & Cloud**
 
-### 🛠️ Developer Tools
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=git,github,vercel,netlify&theme=dark" alt="DevOps and Cloud"/>
+</p>
 
-<img src="https://skillicons.dev/icons?i=git,github,postman,figma,vscode&theme=dark" alt="Developer Tools"/>
-
-### ☁️ Deployment & Hosting
-
-<img src="https://skillicons.dev/icons?i=vercel,netlify&theme=dark" alt="Deployment Platforms"/>
-
-<br/>
+**Additional Platforms & Integrations**
 
 ![Render](https://img.shields.io/badge/Render-000000?style=for-the-badge&logo=render&logoColor=white)
 ![Cloudinary](https://img.shields.io/badge/Cloudinary-3448C5?style=for-the-badge&logo=cloudinary&logoColor=white)
 ![Razorpay](https://img.shields.io/badge/Razorpay-3395FF?style=for-the-badge&logo=razorpay&logoColor=white)
-
-</div>
 
 ### 📚 Computer Science Fundamentals
 
@@ -307,7 +312,7 @@ const prashant = {
 
 <div align="center">
 
-<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=chahar-01&theme=tokyo-night&hide_border=true&area=true" alt="Contribution Activity Graph"/>
+[![Prashant's GitHub Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=chahar-01&bg_color=0d1117&color=70d6ff&line=9200ff&point=ffffff&area=true&area_color=9200ff&hide_border=true)](https://github.com/chahar-01)
 
 </div>
 
@@ -411,6 +416,6 @@ const prashant = {
 
 ⭐ Feel free to explore my repositories and star the projects you find interesting.
 
-  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&amp;color=0:00C9FF,100:9200FF&amp;height=200&amp;section=header&amp;text=Prashant%20Chahar&amp;fontSize=45&amp;fontColor=ffffff&amp;animation=fadeIn" alt="Prashant Chahar"/>&amp;color=0:00C9FF,100:9200FF&amp;height=200&amp;section=header&amp;text=Prashant%20Chahar&amp;fontSize=45&amp;fontColor=ffffff&amp;animation=fadeIn" alt="Prashant Chahar"/>&color=0:00C9FF,50:6A00FF,100:9200FF&height=150&section=footer" alt="Footer"/>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&amp;color=0:00C9FF,50:6A00FF,100:9200FF&amp;height=150&amp;section=footer" alt="Footer"/>
 
 </div>
