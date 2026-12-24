@@ -68,14 +68,101 @@ const prashant = {
 
 ## 🚀 Featured Projects
 
-| Project | Description | Tech Stack |
-| --- | --- | --- |
-| 🎓 StudySphere | EdTech platform with course management, authentication and payments | React, Node.js, MongoDB |
-| 🌱 PlantGuard AI | Plant disease classification with 96.20% validation accuracy | MobileNetV2, PyTorch, FastAPI |
-| 🏨 VistaStay | Web development project | See project repository |
-| 🎲 Dice Game Simulation | Interactive multiplayer dice game | HTML, CSS, JavaScript |
+<table>
+<tr>
+<td width="50%" valign="top">
 
-<!-- Add exact project repository links later. -->
+### 🎓 StudySphere
+
+**Full Stack EdTech Platform**
+
+An online learning platform where students can purchase and access courses while instructors can create and manage educational content.
+
+**Key Features:**
+
+- JWT Authentication
+- OTP Email Verification
+- Role-Based Access Control
+- Razorpay Payment Integration
+- Cloudinary Media Storage
+
+![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
+![Node.js](https://img.shields.io/badge/Node.js-43853D?style=flat-square&logo=node.js&logoColor=white)
+![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white)
+![Express](https://img.shields.io/badge/Express.js-000000?style=flat-square&logo=express&logoColor=white)
+![Razorpay](https://img.shields.io/badge/Razorpay-3395FF?style=flat-square&logo=razorpay&logoColor=white)
+
+[![Live Demo](https://img.shields.io/badge/LIVE_DEMO-00C853?style=for-the-badge&logo=vercel&logoColor=white)](https://study-sphere-beta-lime.vercel.app/)
+
+</td>
+<td width="50%" valign="top">
+
+### 🌱 PlantGuard AI
+
+**AI-Powered Plant Disease Detection**
+
+A deep learning application that identifies plant diseases from leaf images and provides disease information and treatment suggestions.
+
+**Key Features:**
+
+- 96.20% Validation Accuracy
+- 38 Healthy and Diseased Plant Classes
+- Transfer Learning & Fine-Tuning
+- Top 5 Predictions
+- Confidence Scores & Treatment Suggestions
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white)
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
+![MobileNetV2](https://img.shields.io/badge/MobileNetV2-FF6F00?style=flat-square)
+
+[![Live Demo](https://img.shields.io/badge/LIVE_DEMO-00C853?style=for-the-badge&logo=render&logoColor=white)](https://plant-disease-detection-z7mt.onrender.com/)
+
+</td>
+</tr>
+
+<tr>
+<td width="50%" valign="top">
+
+### 🏨 VistaStay
+
+**Web Development Project**
+
+Explore the live VistaStay web application.
+
+![Web Development](https://img.shields.io/badge/Web_Development-7B2CBF?style=flat-square)
+
+[![Live Demo](https://img.shields.io/badge/LIVE_DEMO-00C853?style=for-the-badge&logo=render&logoColor=white)](https://vistastay-w535.onrender.com/)
+
+</td>
+<td width="50%" valign="top">
+
+### 🎲 Dice Game Simulation
+
+**Interactive Multiplayer Dice Game**
+
+A browser-based dice game built using core web technologies.
+
+**Key Features:**
+
+- Multiplayer Dice Rolling
+- Random Number Generation
+- Dynamic DOM Manipulation
+- Automatic Winner Detection
+
+![HTML](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
+![CSS](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
+
+</td>
+</tr>
+</table>
+
+<div align="center">
+
+[![Explore More Projects](https://img.shields.io/badge/Explore_More_Projects-9200FF?style=for-the-badge&logo=github&logoColor=white)](https://github.com/chahar-01?tab=repositories)
+
+</div>
 
 ---
 
