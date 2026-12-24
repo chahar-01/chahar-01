@@ -1,3 +1,8 @@
+
+<div align="center">
+  <img src="./banner.gif" width="100%" alt="Cyberpunk Developer Banner"/>
+</div>
+
 <div align="center">
 
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:00C9FF,100:9200FF&height=220&section=header&text=Prashant%20Chahar&fontSize=45&fontColor=ffffff&animation=fadeIn" />
