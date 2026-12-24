@@ -1,4 +1,3 @@
-
 <!-- ==================== ANIMATED BANNER ==================== -->
 
 <div align="center">
@@ -9,7 +8,7 @@
 
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&amp;color=0:00C9FF,100:9200FF&amp;height=200&amp;section=header&amp;text=Prashant%20Chahar&amp;fontSize=45&amp;fontColor=ffffff&amp;animation=fadeIn" alt="Prashant Chahar"/>
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&amp;color=0:00C9FF,100:9200FF&amp;height=200&amp;section=header&amp;text=Prashant%20Chahar&amp;fontSize=45&amp;fontColor=ffffff&amp;animation=fadeIn" alt="Prashant Chahar"/>&amp;color=0:00C9FF,100:9200FF&amp;height=200&amp;section=header&amp;text=Prashant%20Chahar&amp;fontSize=45&amp;fontColor=ffffff&amp;animation=fadeIn" alt="Prashant Chahar"/>&color=0:00C9FF,50:6A00FF,100:9200FF&height=220&section=header&text=Prashant%20Chahar&fontSize=45&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Full%20Stack%20Developer%20%7C%20AI%20%26%20ML%20Enthusiast&descSize=15&descAlignY=60" alt="Prashant Chahar"/>
 
 [![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=70D6FF&center=true&vCenter=true&width=700&lines=Full+Stack+Developer;AI+%26+ML+Enthusiast;Java+%7C+DSA+%7C+Problem+Solving;Passionate+About+Technology;Building+Ideas+Into+Reality;Always+Learning+Something+New)](https://git.io/typing-svg)
 
@@ -412,6 +411,6 @@ const prashant = {
 
 ⭐ Feel free to explore my repositories and star the projects you find interesting.
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&amp;color=0:00C9FF,50:6A00FF,100:9200FF&amp;height=150&amp;section=footer" alt="Footer"/>
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&amp;color=0:00C9FF,100:9200FF&amp;height=200&amp;section=header&amp;text=Prashant%20Chahar&amp;fontSize=45&amp;fontColor=ffffff&amp;animation=fadeIn" alt="Prashant Chahar"/>&amp;color=0:00C9FF,100:9200FF&amp;height=200&amp;section=header&amp;text=Prashant%20Chahar&amp;fontSize=45&amp;fontColor=ffffff&amp;animation=fadeIn" alt="Prashant Chahar"/>&color=0:00C9FF,50:6A00FF,100:9200FF&height=150&section=footer" alt="Footer"/>
 
 </div>
