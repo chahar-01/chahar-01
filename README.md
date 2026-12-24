@@ -297,15 +297,19 @@ const prashant = {
 <!-- ==================== GITHUB TROPHIES ==================== -->
 
 
+
+<!-- ==================== GITHUB TROPHIES ==================== -->
+
 ## 🏆 GitHub Trophies
 
 <div align="center">
 
-<img width="100%" src="https://github-profile-trophy-fork-two.vercel.app/?username=chahar-01&amp;theme=tokyonight&amp;no-frame=true&amp;no-bg=true&amp;margin-w=10&amp;margin-h=10&amp;row=2&amp;column=4" alt="GitHub Trophies"/>
+<img width="100%" src="https://github-trophies.vercel.app/?username=chahar-01&amp;theme=tokyonight&amp;no-frame=true&amp;no-bg=true&amp;margin-w=10&amp;margin-h=10&amp;row=2&amp;column=4" alt="GitHub Trophies"/>
 
 </div>
 
 ---
+
 
 
 <!-- ==================== ACTIVITY GRAPH ==================== -->
